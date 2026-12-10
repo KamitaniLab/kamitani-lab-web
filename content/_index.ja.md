@@ -22,9 +22,12 @@ web_books:
   - name: "脳とAIをつなぐ数理"
     description: "表現・学習・生成 ── 脳と人工ニューラルネットに共通する数理"
     url: "https://kamitanilab.github.io/neuroAI-math-book/"
-  - name: "統計入門 数理サプリメント"
-    description: "統計入門講義の数理サプリメント"
+  - name: "統計入門 数理サプリメント（日・英）"
+    description: "統計入門講義の数理サプリメント（AI翻訳による英語版草稿あり）"
     url: "https://kamitanilab.github.io/stats-math-supplement/"
+  - name: "再現性と汎化 ― 経験から学ぶ方法を求めて（日・英）"
+    description: "実験データ解析の方法論と統計的推論（公開草稿・AI翻訳による英語版草稿あり）"
+    url: "https://kamitanilab.github.io/repro-generalization-book/"
 ---
 
 Externalizing the mind.

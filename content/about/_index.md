@@ -46,28 +46,35 @@ Department of Neuroinformatics, ATR Computational Neuroscience Laboratories<br>
 
 ### Web Books
 
-Open web books written in the lab (in Japanese).
+Open web books written in the lab (Japanese originals; selected titles also have AI-translated English working editions that have not yet been thoroughly copyedited).
 
 <div class="res-grid">
 <a href="https://kamitanilab.github.io/research-handbook/" class="res-card" target="_blank" rel="noopener">
   <img src="https://www.google.com/s2/favicons?domain=kamitanilab.github.io&sz=64" alt="Research Handbook" class="res-icon">
   <div class="res-info">
     <div class="res-name">読む・書く・伝える：研究の実践ガイド</div>
-    <div class="res-desc">A practical guide to doing research</div>
+    <div class="res-desc">A practical guide to doing research (JA)</div>
   </div>
 </a>
 <a href="https://kamitanilab.github.io/neuroAI-math-book/" class="res-card" target="_blank" rel="noopener">
   <img src="https://www.google.com/s2/favicons?domain=kamitanilab.github.io&sz=64" alt="NeuroAI Mathematics" class="res-icon">
   <div class="res-info">
     <div class="res-name">脳とAIをつなぐ数理</div>
-    <div class="res-desc">Mathematics shared by brains and AI</div>
+    <div class="res-desc">Mathematics shared by brains and AI (JA)</div>
   </div>
 </a>
-<a href="https://kamitanilab.github.io/stats-math-supplement/" class="res-card" target="_blank" rel="noopener">
+<a href="https://kamitanilab.github.io/stats-math-supplement/en/" class="res-card" target="_blank" rel="noopener">
   <img src="https://www.google.com/s2/favicons?domain=kamitanilab.github.io&sz=64" alt="Statistics Supplement" class="res-icon">
   <div class="res-info">
-    <div class="res-name">統計入門 数理サプリメント</div>
-    <div class="res-desc">Mathematical companion to the statistics course</div>
+    <div class="res-name">Introductory Statistics: A Mathematical Supplement</div>
+    <div class="res-desc">Mathematical companion to the statistics course (EN AI-translated draft / JA)</div>
+  </div>
+</a>
+<a href="https://kamitanilab.github.io/repro-generalization-book-en/" class="res-card" target="_blank" rel="noopener">
+  <img src="https://www.google.com/s2/favicons?domain=kamitanilab.github.io&sz=64" alt="Reproducibility and Generalization" class="res-icon">
+  <div class="res-info">
+    <div class="res-name">Reproducibility and Generalization</div>
+    <div class="res-desc">Methods for learning from experience (EN AI-translated draft / JA)</div>
   </div>
 </a>
 </div>

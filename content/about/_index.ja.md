@@ -66,8 +66,15 @@ ATR脳情報通信総合研究所 神経情報学研究室<br>
 <a href="https://kamitanilab.github.io/stats-math-supplement/" class="res-card" target="_blank" rel="noopener">
   <img src="https://www.google.com/s2/favicons?domain=kamitanilab.github.io&sz=64" alt="統計入門 数理サプリメント" class="res-icon">
   <div class="res-info">
-    <div class="res-name">統計入門 数理サプリメント</div>
-    <div class="res-desc">統計入門講義の数理サプリメント</div>
+    <div class="res-name">統計入門 数理サプリメント（日・英）</div>
+    <div class="res-desc">統計入門講義の数理サプリメント（AI翻訳による英語版草稿あり）</div>
+  </div>
+</a>
+<a href="https://kamitanilab.github.io/repro-generalization-book/" class="res-card" target="_blank" rel="noopener">
+  <img src="https://www.google.com/s2/favicons?domain=kamitanilab.github.io&sz=64" alt="再現性と汎化" class="res-icon">
+  <div class="res-info">
+    <div class="res-name">再現性と汎化（日・英）</div>
+    <div class="res-desc">経験から学ぶ方法を求めて（公開草稿・AI翻訳による英語版草稿あり）</div>
   </div>
 </a>
 </div>

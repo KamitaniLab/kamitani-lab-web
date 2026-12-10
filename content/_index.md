@@ -22,9 +22,12 @@ web_books:
   - name: "脳とAIをつなぐ数理"
     description: "The mathematics shared by brains and artificial neural networks"
     url: "https://kamitanilab.github.io/neuroAI-math-book/"
-  - name: "統計入門 数理サプリメント"
-    description: "Mathematical companion to the introductory statistics course"
-    url: "https://kamitanilab.github.io/stats-math-supplement/"
+  - name: "Introductory Statistics: A Mathematical Supplement (EN / JA)"
+    description: "Mathematical companion to the introductory statistics course — AI-translated English working edition (not yet thoroughly copyedited)"
+    url: "https://kamitanilab.github.io/stats-math-supplement/en/"
+  - name: "Reproducibility and Generalization (EN / JA)"
+    description: "In Search of Methods for Learning From Experience — AI-translated English working draft (not yet thoroughly copyedited)"
+    url: "https://kamitanilab.github.io/repro-generalization-book-en/"
 ---
 
 
